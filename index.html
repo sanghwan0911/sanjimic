@@ -23,6 +23,12 @@ header{position:sticky;top:0;z-index:20;height:var(--header);background:#fffffff
 
 /* 검색 및 답변 최적화 콘텐츠 */
 .faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.faq-item h3{font-size:clamp(20px,2vw,25px);line-height:1.5;margin:0 0 12px}.faq-item p{margin:0;line-height:1.8}.teaching-example{margin-top:24px}.example-steps{padding-left:1.4em;line-height:1.8}.example-steps li{margin:.45em 0}.hero h1{font-size:clamp(36px,4.3vw,66px)}.category,.teaching-example,#reels-master{scroll-margin-top:calc(var(--header) + 18px)}@media(max-width:767px){.faq-grid{grid-template-columns:1fr}.hero h1{font-size:clamp(32px,7.2vw,48px)}}
+
+/* 메인 프로필 사진: 기존 표시 폭의 약 50%, 원본 비율 유지 */
+.hero .photo-frame{width:min(50%,232.5px);max-width:232.5px;min-width:0;margin-inline:auto;padding:6px;border-radius:15px;align-self:center;justify-self:center}
+.hero .photo-frame img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center;border-radius:10px}
+.hero .photo-caption{font-size:clamp(8px,.8vw,11px);letter-spacing:.04em;padding:6px 2px 0;gap:4px;flex-wrap:wrap}
+@media(max-width:600px){.hero .photo-frame{width:min(50%,175px);max-width:175px;margin-top:4px}}
 </style>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
